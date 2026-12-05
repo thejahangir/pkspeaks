@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PKSpeaks — Prashant Kishor’s Political Insight &amp; Video Aggregator</title>
+  <meta name="description"
+    content="A curated public video archive of Prashant Kishor's interviews, speeches, press conferences, podcasts, and media bytes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('pkspeaks_theme');
+        if (stored === 'dark') {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      } catch (e) { }
+    })();
+  </script>
+</head>
+
+<body
+  class="bg-[#F8F9FA] text-[#000000] dark:bg-[#0F1115] dark:text-slate-100 antialiased transition-colors duration-200 selection:bg-[#0077b6]/15 selection:text-[#03045e] dark:selection:bg-[#0077b6]/30 dark:selection:text-slate-100">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
